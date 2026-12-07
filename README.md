@@ -1,10 +1,19 @@
-# Tiago Silva
-[![Gmail Badge](https://img.shields.io/badge/-tiago.hsilva@al.infnet.edu.br-c14438?style=flat-square&logo=Gmail&logoColor=white&link=mailto:tiago.hsilva@al.infnet.edu.br)](mailto:tiago.hsilva@al.infnet.edu.br)
-[![Outlook Badge](https://img.shields.io/badge/-tiago.silva.93@hotmail.com-blue?style=flat-square&logo=Microsoft-Outlook&logoColor=white&link=mailto:tiago.silva.93@hotmail.com)](mailto:tiago.silva.93@hotmail.com)
+## Hi, I'm Tiago
 
-Mobile and Web developer with focus on Coffee, Beer, Kotlin and Web development
+Senior Mobile Engineer at RecargaPay, working on Core Mobile: the platform that lets product squads ship fast and safely.
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=tiagohs&layout=compact)](https://github.com/anuraghazra/github-readme-stats)
+- 8+ years building consumer apps at RecargaPay, Americanas and Ingresso.com (Fandango / NBCUniversal)
+- React Native, native Android (Kotlin) and iOS (Swift)
+- CI/CD, over-the-air updates, mobile security and performance
+- Currently studying AI engineering: LLM agents, MCP and evals
 
-<img align="center" alt="tiagohs's Github Stats" src="https://github-readme-stats.vercel.app/api?username=tiagohs&show_icons=true&hide_border=true&count_private=true" />
+### Projects
 
+- [HQR Comics Reader](https://github.com/tiagohs/hqr-comics-reader) — online comics reader for Android (Kotlin)
+- [Script Reader](https://github.com/tiagohs/script-reader) — screenplay reader for Android (Kotlin)
+- [PopMovies-iOS](https://github.com/tiagohs/PopMovies-iOS) — movie app for iOS (Swift, VIPER)
+- [PopMovies](https://github.com/tiagohs/PopMovies) — movie organizer for Android (Java, RxJava)
+
+### Contact
+
+[LinkedIn](https://www.linkedin.com/in/tiago-silva-395868b7/)
