@@ -7,12 +7,19 @@ Senior Mobile Engineer at RecargaPay, working on Core Mobile: the platform that 
 - CI/CD, over-the-air updates, mobile security and performance
 - Currently studying AI engineering: LLM agents, MCP and evals
 
-### Projects
+### Apps on Google Play
 
-- [HQR Comics Reader](https://github.com/tiagohs/hqr-comics-reader) — online comics reader for Android (Kotlin)
-- [Script Reader](https://github.com/tiagohs/script-reader) — screenplay reader for Android (Kotlin)
-- [PopMovies-iOS](https://github.com/tiagohs/PopMovies-iOS) — movie app for iOS (Swift, VIPER)
-- [PopMovies](https://github.com/tiagohs/PopMovies) — movie organizer for Android (Java, RxJava)
+- Cinema History — film history app for Android
+- Rabisco Stickers and Fun Stickers — WhatsApp sticker apps for Android
+- Script Reader - cinema script reader
+- Metasfera - app of metas
+
+### Open source
+
+- [PopMovies-iOS](https://github.com/tiagohs/PopMovies-iOS) — movie app for iOS (Swift, VIPER, RxSwift)
+- [PopMovies](https://github.com/tiagohs/PopMovies) — movie organizer for Android (Java, RxJava, Firebase)
+- [react-tvshows](https://github.com/tiagohs/react-tvshows) — TV show social network (React, TypeScript)
+- [viper-module-generator](https://github.com/tiagohs/viper-module-generator) — VIPER module generator for Swift projects
 
 ### Contact
 
